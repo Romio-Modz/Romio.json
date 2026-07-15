@@ -1,5 +1,5 @@
 {
-  "shouldCrash": false,
+  "shouldCrash": true,
   "dialogTitle": "ONLINE BOSTER",
   "bosterVersion": "17.10.7",
   "launches": "0",
